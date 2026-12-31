@@ -1,0 +1,54 @@
+1:"$Sreact.fragment"
+2:"/blog-site/_next/static/chunks/1zoye3znjbaps.js"
+3:"/blog-site/_next/static/chunks/206pbg4epwp-p.js"
+4:"/blog-site/_next/static/chunks/1reh0hfx860zb.js"
+5:"/blog-site/_next/static/chunks/250ds_cocbgku.js"
+6:"/blog-site/_next/static/chunks/33as96timoz0p.js"
+7:I[48216,["$2","$3","$4","$5","$6"],"Frame"]
+8:I[39756,["$2","$3","$4","$5","$6"],"default"]
+9:I[37457,["$2","$3","$4","$5","$6"],"default"]
+a:"/blog-site/_next/static/chunks/2-ue40fbvxqhl.js"
+b:I[22016,["$2","$3","$4","$5","$6","$a"],""]
+12:"ViewportBoundary"
+13:I[97367,["$2","$3","$4","$5","$6"],"$12"]
+15:"MetadataBoundary"
+16:I[97367,["$2","$3","$4","$5","$6"],"$15"]
+17:"$Sreact.suspense"
+19:I[68027,["$2","$3","$4","$5","$6"],"default",1]
+:HL["/blog-site/_next/static/chunks/0kldf06kupalp.css","style"]
+:HL["/blog-site/_next/static/chunks/43dwh9oeiztba.css","style"]
+:HL["/blog-site/_next/static/chunks/3u4_ng3wqo4ly.css","style"]
+:HC["/",""]
+d:X
+f:T428,MIT License
+
+Copyright (c) 2023 Next UI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"mx-auto max-w-[730px] p-4 text-base leading-7","children":[["$","$Lb",null,{"href":"/","className":"lg inline-flex rounded-full px-4 text-sm py-2","children":"← 返回首页"}],["$","h1",null,{"className":"font-display text-4xl my-8 font-semibold","children":"致谢与授权"}],["$","p",null,{"children":["首页、导航、交互与部分演示素材改编自 ",["$","a",null,{"className":"underline","href":"https://github.com/itsEricWu/ericwu.me","children":"Eric Wu 的开源个人站"}],"。网站沿用原站的部分公开项目案例来演示交互，项目和商标归各自所有。"]}],["$","p",null,{"className":"mt-6","children":["3D 模型 ",["$","a",null,{"className":"underline","href":"https://sketchfab.com/3d-models/mini-john-cooper-works-challenge-aa8421c3c278444c9c0480b71859c1bb","children":"Mini John Cooper Works Challenge"}]," ","由 ",["$","a",null,{"href":"https://sketchfab.com/890244234","className":"underline","children":"BadKarma™"}]," ","制作，按 ",["$","a",null,{"className":"underline","href":"https://creativecommons.org/licenses/by/4.0/","children":"CC BY 4.0"}]," ","授权。沿用参考仓库的压缩模型，调整了场景、灯光、材质和视角。"]}],["$","p",null,{"className":"mt-6","children":"字体为 Fraunces、Figtree 和思源宋体。地形与地球数据来自参考站的雷尼尔山等高线与 Natural Earth。"}],["$","pre",null,{"className":"mt-6 text-xs text-muted whitespace-pre-wrap leading-5","children":"$f"}]]}],["$L10"],"$L11"]}],"p":false,"v":null}}]]
+c:[["children",{"s":"credits","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","credits",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/0kldf06kupalp.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/43dwh9oeiztba.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/3u4_ng3wqo4ly.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/blog-site/_next/static/chunks/1zoye3znjbaps.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/blog-site/_next/static/chunks/206pbg4epwp-p.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/blog-site/_next/static/chunks/1reh0hfx860zb.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/blog-site/_next/static/chunks/250ds_cocbgku.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/blog-site/_next/static/chunks/33as96timoz0p.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"ff","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto text-center my-36","children":[["$","h1",null,{"className":"text-6xl","children":"404"}],["$","p",null,{"className":"my-6","children":"没有找到这个页面"}],["$","$Lb",null,{"href":"/","className":"chip","children":"返回首页"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/0kldf06kupalp.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/43dwh9oeiztba.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/3u4_ng3wqo4ly.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"1EHEo748CjBbTfFyrMOoA"}
+1a:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+d:C
+10:["$","script","script-0",{"src":"/blog-site/_next/static/chunks/2-ue40fbvxqhl.js","async":true,"nonce":"$undefined"}]
+11:["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f2f2","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0b0f11","media":"(prefers-color-scheme: dark)"}]]
+1c:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+18:[["$","title","0",{"children":"致谢 · TooWhiteT"}],["$","meta","1",{"name":"description","content":"喜欢写代码，也喜欢研究界面里那些微小的交互。这里放着我的开发笔记、做过的小工具，还有偶尔的生活片段。比如海边的一段路，或是清晨落在山顶的一束光。"}],["$","link","2",{"rel":"alternate","type":"application/rss+xml","href":"https://toowhitet.github.io/blog-site/feed.xml"}],["$","link","3",{"rel":"icon","href":"/blog-site/media/avatar.webp"}],["$","$L1c","4",{}]]
+1b:null

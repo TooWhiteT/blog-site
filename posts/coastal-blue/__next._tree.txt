@@ -1,0 +1,8 @@
+:HL["/blog-site/_next/static/chunks/0kldf06kupalp.css","style"]
+:HL["/blog-site/_next/static/chunks/43dwh9oeiztba.css","style"]
+:HL["/blog-site/_next/static/chunks/3u4_ng3wqo4ly.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"coastal-blue","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"posts","h":262240,"c":"$Q2"}]]
+0:{"b":"1EHEo748CjBbTfFyrMOoA","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

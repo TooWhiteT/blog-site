@@ -1,0 +1,62 @@
+1:"$Sreact.fragment"
+2:"/blog-site/_next/static/chunks/1zoye3znjbaps.js"
+3:"/blog-site/_next/static/chunks/206pbg4epwp-p.js"
+4:"/blog-site/_next/static/chunks/1reh0hfx860zb.js"
+5:"/blog-site/_next/static/chunks/250ds_cocbgku.js"
+6:"/blog-site/_next/static/chunks/33as96timoz0p.js"
+7:I[48216,["$2","$3","$4","$5","$6"],"Frame"]
+8:I[39756,["$2","$3","$4","$5","$6"],"default"]
+9:I[37457,["$2","$3","$4","$5","$6"],"default"]
+a:"/blog-site/_next/static/chunks/2_vu9dwff-ccn.js"
+b:"/blog-site/_next/static/chunks/0806ut322x1uj.js"
+c:I[22016,["$2","$3","$4","$5","$6","$a","$b"],""]
+17:I[34565,["$2","$3","$4","$5","$6","$a","$b"],"ReaderTools"]
+18:I[5500,["$2","$3","$4","$5","$6","$a","$b"],"Image"]
+19:I[34565,["$2","$3","$4","$5","$6","$a","$b"],"CodeBlock"]
+2c:"ViewportBoundary"
+2d:I[97367,["$2","$3","$4","$5","$6"],"$2c"]
+2e:"MetadataBoundary"
+2f:I[97367,["$2","$3","$4","$5","$6"],"$2e"]
+30:"$Sreact.suspense"
+31:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+:HL["/blog-site/_next/static/chunks/0kldf06kupalp.css","style"]
+:HL["/blog-site/_next/static/chunks/43dwh9oeiztba.css","style"]
+:HL["/blog-site/_next/static/chunks/3u4_ng3wqo4ly.css","style"]
+e:X
+11:X
+11:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto max-w-[760px] relative reading px-[18px]","data-col":"post","children":[["$","$L17",null,{"lang":"en"}],["$","article",null,{"lang":"en","children":[["$","$Lc",null,{"className":"lg inline-flex h-9 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium","data-cursor":"All posts","href":"/en/posts/","children":[["$","span",null,{"aria-hidden":true,"className":"lg-caustic"}],["$","span",null,{"children":"← All posts"}]]}],["$","header",null,{"className":"mt-8 mb-6","children":[["$","time",null,{"className":"eyebrow","dateTime":"2026-08-16","children":"August 16, 2026"}],["$","h1",null,{"className":"mt-3 font-display text-[clamp(2.1rem,4.8vw,3.2rem)] leading-[1.06] font-semibold tracking-[-0.018em] text-balance zh:leading-[1.3]","children":"A little sunrise on the web"}]]}],false,["$","div",null,{"className":"prose","children":[["$","p",null,{"children":"A clock can feel a little like a window. Blue light falls across the ridges by day. At night a pale moon leaves the digits easy to read."}],"\n",["$","p",null,{"children":["$","$L18",null,{"alt":"The first light on a mountain","src":"/blog-site/media/dawn.webp","width":1440,"height":960,"loading":"eager"}]}],"\n",["$","h2",null,{"id":"layer-the-landscape","children":"Layer the landscape"}],"\n",["$","p",null,{"children":"Separate the sky, the sun, the ridges and the time. The distant ridge should almost blend into the sky, with the darkest trees in front. Shrink it to phone size before adding details."}],"\n",["$","aside",null,{"className":"note","children":"The small button in the clock switches between day and night. Your theme stays independent of the time zone."}],"\n",["$","h2",null,{"id":"set-the-time-zone","children":"Set the time zone"}],"\n",["$","p",null,{"children":"I use the browser’s built-in date formatter. Setting the hour cycle explicitly keeps midnight at 00."}],"\n",["$","$L19",null,{"lang":"en","language":"ts","children":["$","code",null,{"className":"hljs language-ts","children":[["$","span",null,{"className":"hljs-keyword","children":"const"}]," clock = ",["$","span",null,{"className":"hljs-keyword","children":"new"}]," ",["$","span",null,{"className":"hljs-title class_","children":"Intl"}],".",["$","span",null,{"className":"hljs-title class_","children":"DateTimeFormat"}],"(",["$","span",null,{"className":"hljs-string","children":"'en-GB'"}],", {\n  ",["$","span",null,{"className":"hljs-attr","children":"timeZone"}],": ",["$","span",null,{"className":"hljs-string","children":"'Asia/Shanghai'"}],",\n  ",["$","span",null,{"className":"hljs-attr","children":"hourCycle"}],": ",["$","span",null,{"className":"hljs-string","children":"'h23'"}],",\n  ","$L1a",": ","$L1b",",\n  ","$L1c",": ","$L1d",",\n})\n\nclock.","$L1e","(","$L1f"," ","$L20","())\n"]}]}],"\n","$L21","\n","$L22","\n","$L23","\n","$L24"]}],"$L25"]}],"$L26","$L27"]}],["$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$e"}}]]
+14:[["children",{"s":{"n":"slug","t":"d","k":"first-light","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@15","v":"$11","s":"$e"},"c":"$Q16"}]]
+12:[["children",{"s":"posts","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@13","v":"$11","s":"$e"},"c":"$Q14"}]]
+f:[["children",{"s":"en","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/0kldf06kupalp.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/43dwh9oeiztba.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/blog-site/_next/static/chunks/3u4_ng3wqo4ly.css","precedence":"next"}],["$","script","script-0",{"src":"/blog-site/_next/static/chunks/1zoye3znjbaps.js","async":true}],["$","script","script-1",{"src":"/blog-site/_next/static/chunks/206pbg4epwp-p.js","async":true}],["$","script","script-2",{"src":"/blog-site/_next/static/chunks/1reh0hfx860zb.js","async":true}],["$","script","script-3",{"src":"/blog-site/_next/static/chunks/250ds_cocbgku.js","async":true}],["$","script","script-4",{"src":"/blog-site/_next/static/chunks/33as96timoz0p.js","async":true}]],["$","html",null,{"lang":"zh-CN","className":"ff","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","div",null,{"className":"mx-auto text-center my-36","children":[["$","h1",null,{"className":"text-6xl","children":"404"}],["$","p",null,{"className":"my-6","children":"没有找到这个页面"}],["$","$Lc",null,{"href":"/","className":"chip","children":"返回首页"}]]}],[]]}]}]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f2f2","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0b0f11","media":"(prefers-color-scheme: dark)"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"A little sunrise on the web · TooWhiteT"}],["$","meta","1",{"name":"description","content":"A small clock, a circle of light and three layers of mountains."}],["$","link","2",{"rel":"canonical","href":"https://toowhitet.github.io/blog-site/en/posts/first-light/"}],["$","link","3",{"rel":"alternate","hrefLang":"zh-CN","href":"https://toowhitet.github.io/blog-site/posts/first-light/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://toowhitet.github.io/blog-site/en/posts/first-light/"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://toowhitet.github.io/blog-site/feed.xml"}],["$","meta","6",{"property":"og:title","content":"A little sunrise on the web"}],["$","meta","7",{"property":"og:description","content":"A small clock, a circle of light and three layers of mountains."}],["$","meta","8",{"property":"og:url","content":"https://toowhitet.github.io/blog-site/en/posts/first-light/"}],["$","meta","9",{"property":"og:image","content":"https://toowhitet.github.io/blog-site/media/dawn-sm.webp"}],["$","meta","10",{"property":"og:type","content":"article"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"A little sunrise on the web"}],["$","meta","13",{"name":"twitter:description","content":"A small clock, a circle of light and three layers of mountains."}],["$","meta","14",{"name":"twitter:image","content":"https://toowhitet.github.io/blog-site/media/dawn-sm.webp"}],["$","link","15",{"rel":"icon","href":"/blog-site/media/avatar.webp"}],["$","$L31","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@32","v":null,"s":"$e"}},"u":"$@33","b":"1EHEo748CjBbTfFyrMOoA"}
+34:I[5014,["$2","$3","$4","$5","$6","$a","$b"],"default"]
+35:I[34565,["$2","$3","$4","$5","$6","$a","$b"],"Comments"]
+36:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+1a:["$","span",null,{"className":"hljs-attr","children":"hour"}]
+1b:["$","span",null,{"className":"hljs-string","children":"'2-digit'"}]
+1c:["$","span",null,{"className":"hljs-attr","children":"minute"}]
+1d:["$","span",null,{"className":"hljs-string","children":"'2-digit'"}]
+1e:["$","span",null,{"className":"hljs-title function_","children":"format"}]
+1f:["$","span",null,{"className":"hljs-keyword","children":"new"}]
+20:["$","span",null,{"className":"hljs-title class_","children":"Date"}]
+21:["$","h2",null,{"id":"keep-the-colon-still","children":"Keep the colon still"}]
+22:["$","p",null,{"children":"Digit widths can make the colon wobble. A typeface with tabular figures solves it."}]
+23:["$","$L19",null,{"lang":"en","language":"css","children":["$","code",null,{"className":"hljs language-css","children":[["$","span",null,{"className":"hljs-selector-tag","children":"time"}]," {\n  ",["$","span",null,{"className":"hljs-attribute","children":"font-variant-numeric"}],": tabular-nums;\n  ",["$","span",null,{"className":"hljs-attribute","children":"letter-spacing"}],": -",["$","span",null,{"className":"hljs-number","children":"0.045em"}],";\n}\n"]}]}]
+24:["$","p",null,{"children":"Switch off the animations for the last check. If the time is easy to read at a glance, the clock is ready."}]
+25:["$","div",null,{"className":"tag-row","children":[["$","span",null,{"children":["Design"," · ","1 min read"]}],[["$","span","CSS",{"children":["# ","CSS"]}],["$","span","Interaction",{"children":["# ","Interaction"]}]]]}]
+26:["$","$Lc",null,{"className":"next-post card","href":"/en/posts/coastal-blue/","children":[["$","div",null,{"children":[["$","small",null,{"children":"Read next"}],["$","h2",null,{"children":"How many blues are in the sea?"}]]}],["$","$L34",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"size":22}]]}]
+27:["$","$L35",null,{"lang":"en","slug":"first-light"}]
+28:["$","script","script-0",{"src":"/blog-site/_next/static/chunks/2_vu9dwff-ccn.js","async":true}]
+29:["$","script","script-1",{"src":"/blog-site/_next/static/chunks/0806ut322x1uj.js","async":true}]
+2a:["$","$L36",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+e:300
+37:null
+33:true
+e:C
+15:"$undefined"
+13:"$undefined"
+10:"$undefined"
+d:"$undefined"
+32:"$undefined"
+2b:"$undefined"

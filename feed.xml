@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>
+    <title>TooWhiteT</title><link>https://toowhitet.github.io/blog-site/</link>
+    <description>喜欢写代码，也喜欢研究界面里那些微小的交互。这里放着我的开发笔记、做过的小工具，还有偶尔的生活片段。比如海边的一段路，或是清晨落在山顶的一束光。</description><item><title>把日出装进网页</title><link>https://toowhitet.github.io/blog-site/posts/first-light/</link><guid>https://toowhitet.github.io/blog-site/posts/first-light/</guid>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate><description>一块会随昼夜变色的时钟，从三层山影和一轮太阳开始。</description></item><item><title>海边的蓝，有多少种？</title><link>https://toowhitet.github.io/blog-site/posts/coastal-blue/</link><guid>https://toowhitet.github.io/blog-site/posts/coastal-blue/</guid>
+      <pubDate>Tue, 21 Jul 2026 00:00:00 GMT</pubDate><description>沿着一条通向海边的公路，收集五个夏日的颜色。</description></item><item><title>让键盘也能逛完整个博客</title><link>https://toowhitet.github.io/blog-site/posts/keyboard/</link><guid>https://toowhitet.github.io/blog-site/posts/keyboard/</guid>
+      <pubDate>Sat, 13 Jun 2026 00:00:00 GMT</pubDate><description>从搜索框开始，检查焦点能否回到出发的地方。</description></item><item><title>长代码块与窄屏幕</title><link>https://toowhitet.github.io/blog-site/posts/reading-width/</link><guid>https://toowhitet.github.io/blog-site/posts/reading-width/</guid>
+      <pubDate>Thu, 07 May 2026 00:00:00 GMT</pubDate><description>让代码横向滚动，同时让正文保持在屏幕之内。</description></item></channel></rss>
